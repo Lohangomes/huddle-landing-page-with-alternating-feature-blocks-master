@@ -1,0 +1,130 @@
+footer {
+  width: 100%;
+  padding-top: 14rem;
+  padding-bottom: 8.0rem;
+  background-color: $Very-Dark-Cyan;
+
+  
+
+  .logo {
+    max-width: 18rem;
+    margin-bottom: 3rem;
+  }
+
+  .navegacoes {
+    display: flex;
+    justify-content: space-between;
+
+    .contato {
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      width: 100%;
+      gap: 1.5rem;
+      max-width: 36rem;
+      li {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+
+        &:first-child {
+          img {
+            align-self: flex-start;
+          }
+        }
+      }
+
+      p {
+        color: #ffffff;
+      }
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 30rem;
+      ul {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+
+        li {
+          &:hover {
+            a {
+              opacity: 0.5;
+              text-decoration: underline;
+            }
+          }
+        }
+
+        a {
+          color: #ffffff;
+          transition: all 0.3s ease;
+        }
+      }
+    }
+
+    .social {
+      display: flex;
+      align-items: flex-start;
+      gap: 2rem;
+
+      
+
+      .fa-facebook-f,
+      .fa-twitter,
+      .fa-instagram {
+        color: #ffffff;
+        border: 1px solid #FFFFFF;
+        border-radius: 50%;
+        padding: 1.0rem;
+        transition: all 0.3s ease;
+        &:hover{
+          color: $Pink;
+          border-color:$Pink ;
+        }
+      }
+    }
+  }
+
+  .copy{
+    color: #FFFFFF;
+    text-align: end;
+    margin-top: 2.0rem;
+    font-size: 1.4rem;
+  }
+
+  @media (max-width:998px) {
+     .navegacoes{
+      flex-direction: column;
+      align-items: center;
+      gap: 3.0rem;
+      .contato{
+        max-width: 100%;
+      }
+
+      nav{
+        max-width: 60.0rem;
+      }
+     }
+
+     .copy{
+      text-align: center;
+     }
+  }
+
+   @media (max-width: 480px) {
+    
+    .navegacoes{
+      nav{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+      }
+    }
+
+
+  }
+  
+}
